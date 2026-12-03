@@ -1,0 +1,42 @@
+{
+  "duration_limits_min": [
+    2,
+    120
+  ],
+  "numerical_cols": [
+    "total_items",
+    "order_value",
+    "distinct_item_count",
+    "cheapest_item_price",
+    "costliest_item_price",
+    "dashers_on_shift",
+    "dashers_busy",
+    "waiting_orders",
+    "estimated_order_place_duration",
+    "est_drive_secs",
+    "order_hour",
+    "order_day_of_week",
+    "is_weekend",
+    "dasher_info_missing",
+    "dasher_busy_ratio",
+    "orders_per_dasher",
+    "avg_item_price",
+    "price_range",
+    "item_diversity_ratio",
+    "est_total_trip_min"
+  ],
+  "categorical_cols": [
+    "store_category",
+    "market_id",
+    "order_method"
+  ],
+  "store_cols": [
+    "store_id"
+  ],
+  "test_metrics": {
+    "RMSE": 13.726,
+    "MAE": 10.241,
+    "R2": 0.376,
+    "within_10_min_%": 59.623
+  }
+}
